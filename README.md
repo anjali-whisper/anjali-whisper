@@ -48,9 +48,11 @@ I'm a developer focused on building backend applications and scalable services u
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anjali-whisper&show_icons=true&theme=tokyonight" height="165"/>
-</p>
+![GitHub Streak](https://streak-stats.demolab.com/?user=anjali-whisper&theme=tokyonight&hide_border=true)
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anjali-whisper&theme=tokyonight)
+
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anjali-whisper&theme=tokyonight)
 
 ## 🚀 Featured Projects
 
