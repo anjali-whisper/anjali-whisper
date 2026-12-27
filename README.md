@@ -47,7 +47,11 @@ I'm a developer focused on building backend applications and scalable services u
 ![STS](https://img.shields.io/badge/Spring_Tool_Suite-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
 ## 🚀 Featured Projects
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anjali-whisper&show_icons=true&theme=tokyonight" height="165"/>
+</p>
 ### ⚡ VoltGrid: Smart EV Charging & Slot Booking Platform
 A microservices-based electric vehicle charging platform.
 
