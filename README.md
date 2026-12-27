@@ -26,7 +26,7 @@ I'm a developer focused on building backend applications and scalable services u
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-6A1B9A?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-Architecture-6A5ACD?style=for-the-badge)
 
 ### Database
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
